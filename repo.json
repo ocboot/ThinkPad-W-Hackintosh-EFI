@@ -1,0 +1,35 @@
+{
+  "repo": "ThinkPad-W-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "ThinkPad W",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ThinkPad W (2 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "thinkpad"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/ThinkPad/W/W530",
+      "slug": "thinkpad-w530-efi",
+      "title_en": "ThinkPad W530",
+      "folder": "ThinkPad-W530",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/W/W541",
+      "slug": "thinkpad-w541-efi",
+      "title_en": "ThinkPad W541",
+      "folder": "ThinkPad-W541",
+      "version": "1.0.8"
+    }
+  ]
+}
