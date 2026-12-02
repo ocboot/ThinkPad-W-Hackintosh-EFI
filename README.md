@@ -17,8 +17,8 @@
 
 ## Supported Models
 
-- **ThinkPad W530** — [EFI Download](https://github.com/ocboot/ThinkPad-W-Hackintosh-EFI/releases/download/latest/ThinkPad-W530-EFI.7z) · [Details](https://ocboot.com/thinkpad-w530-efi/)
-- **ThinkPad W541** — [EFI Download](https://github.com/ocboot/ThinkPad-W-Hackintosh-EFI/releases/download/latest/ThinkPad-W541-EFI.7z) · [Details](https://ocboot.com/thinkpad-w541-efi/)
+- **ThinkPad W530** — [EFI Download](https://github.com/ocboot/ThinkPad-W-Hackintosh-EFI/releases/download/latest/ThinkPad-W530-EFI.7z) · [Details](https://ocboot.com/thinkpad-w530-hackintosh-efi/)
+- **ThinkPad W541** — [EFI Download](https://github.com/ocboot/ThinkPad-W-Hackintosh-EFI/releases/download/latest/ThinkPad-W541-EFI.7z) · [Details](https://ocboot.com/thinkpad-w541-hackintosh-efi/)
 
 ## Installation Guide
 
